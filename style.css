@@ -255,5 +255,24 @@
     margin:8px;
 }
 
+.hero_section{
+    background-image:url("assets/ChatGPT Image Jan 26, 2026, 06_41_40 PM.png");
+    background-size:cover;
+    height:550px;
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+}
 
+.hero_msg{
+    background-color:white;
+    color:black;
+    height:30px;
+    width:80%;
+    margin:30px;
+}
+
+.hero_msg a{
+    color:#007185;
+}
 
