@@ -278,15 +278,69 @@
 
 .content_section{
     display:flex;
+    flex-wrap:wrap;
     justify-content:space-evenly;
-    padding:5px;
+    padding:10px;
     background-color:#e2e7e6;
 }
 
 .box{
-    border:2px solid black;
+    border:2px transparent rgb(185, 179, 179);
     height:300px;
     width:23%;
     background-color:white;
+    padding:20px 0px 15px;
 }
 
+.box_image_1{
+    background-image:url("assets/ChatGPT Image Jan 26, 2026, 08_58_31 PM.png");
+    background-size:cover;
+    height:200px;
+    margin:1rem;
+}
+.box_image_2{
+    background-image:url("assets/ChatGPT Image Jan 26, 2026, 09_20_41 PM.png");
+    background-size:cover;
+    height:200px;
+    margin:1rem;
+}
+.box_image_3{
+    background-image:url("assets/ChatGPT Image Jan 26, 2026, 08_54_02 PM.png");
+    background-size:cover;
+    height:200px;
+    margin:1rem;
+}
+.box_image_4{
+    background-image:url("assets/ChatGPT Image Jan 26, 2026, 09_03_41 PM.png");
+    background-size:cover;
+    height:200px;
+    margin:1rem;
+}
+.box_image_5{
+    background-image:url("assets/ChatGPT Image Jan 26, 2026, 08_58_31 PM.png");
+    background-size:cover;
+    height:200px;
+    margin:1rem;
+}
+.box_image_6{
+    background-image:url("assets/ChatGPT Image Jan 26, 2026, 09_20_41 PM.png");
+    background-size:cover;
+    height:200px;
+    margin:1rem;
+}
+.box_image_7{
+    background-image:url("assets/ChatGPT Image Jan 26, 2026, 08_54_02 PM.png");
+    background-size:cover;
+    height:200px;
+    margin:1rem;
+}
+.box_image_8{
+    background-image:url("assets/ChatGPT Image Jan 26, 2026, 09_03_41 PM.png");
+    background-size:cover;
+    height:200px;
+    margin:1rem;
+}
+
+.box_content{
+    margin:0.5rem;
+}
