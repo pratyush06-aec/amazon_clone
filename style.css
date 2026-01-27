@@ -393,3 +393,15 @@ ul p{
     margin-top:12px;
 }
 
+.footer_section_4{
+    background-color:rgb(4, 49, 80);
+    color:#e2e7e6;
+    height:80px;
+    text-align:center;
+    padding-top:10px;
+    font-size:0.79rem;
+}
+.section_2{
+    font-size:0.79rem;
+    padding-top:2px;
+}
